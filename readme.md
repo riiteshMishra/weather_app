@@ -6,7 +6,7 @@ A responsive Weather Application built using **HTML, CSS, and Vanilla JavaScript
 
 ## 🚀 Live Demo
 
-🔗 https://your-username.github.io/weather-app/
+🔗 https://riiteshmishra.github.io/weather_app
 
 ---
 
